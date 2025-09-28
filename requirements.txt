@@ -1,0 +1,8 @@
+python-dotenv
+openai
+pandas 
+numpy
+flask
+groq
+pyyaml
+markdown
